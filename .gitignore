@@ -1,0 +1,12 @@
+# weights & data - too big
+
+*.pth
+*.pt
+*.bin
+tamil_wiki.txt
+main.ipynb
+
+#python junk
+.venv/
+__pycache__/
+.ipynb_checkpoints/
